@@ -14,11 +14,11 @@ You will know if you encountered an issue like this if an error popup window app
 Although it is not entirely clear what can cause this behavior, it has been observed that the issue can be persistent in files that have more than one parent class e.g.
 
 ```actionscript
-public class Class1 () {
+public class Class1 {
   // Does something
 }
 
-public class Class2 () {
+public class Class2 {
   // Does something
 }
 ```
