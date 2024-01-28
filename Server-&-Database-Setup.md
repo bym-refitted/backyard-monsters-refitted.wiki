@@ -22,27 +22,59 @@ The default configuration will work fine but should you wish to modify it, the s
 
 - **`SESSION_LIFETIME:`** is used to specify how long until a JWT is no longer valid. By default we use 30 days for production (30d), but this can be brought down for development purposes. Must be a number (seconds) or a string with a number followed by a time unit (Ex. 30m = 30 minutes, 30d = 30 days, 30 = 30 seconds) for details of all the variations, refer to https://www.npmjs.com/package/jsonwebtoken#jwtsignpayload-secretorprivatekey-options-callback
 
+- **`ENV:`** this determines the environment in which your application is executing in, by default it is set to local.
+
+- **`DB_NAME:`** the name of your database.
+
+- **`DB_HOST:`** the hostname.
+
+- **`DB_PORT:`** the port your database is running on (3306 is default for MySQL).
+
+- **`DB_USER:`** the database user. Default is root for local.
+
+- **`DB_PASSWORD:`** the database password. Default is an empty field for local.
+
 <br />
 
 ## Database Setup
-For our current database implementation, we have adopted [SQLite](https://www.sqlite.org/index.html) with [MikroORM](https://mikro-orm.io/). 
-
-We have chosen this approach as we would like to get to a point were it can be fully playable locally. By using this approach, it allows for the entire database to be stored as a single file on the disk. If and when the multiplayer portion of the game gets rebuilt, we will more than likely be switching to a better solution such as Postgres, MongoDB, MariaDB, etc.
+For our current database implementation, we have adopted [MariaDB](https://mariadb.org/) with [MikroORM](https://mikro-orm.io/). We have chosen to migrate to this database for faster concurrency and transactions.
 
 <br>
 
-1. To begin, run the following commands within your `./server` directory of the project:
+1. To begin, download and install [XAMPP](https://www.apachefriends.org/) for your operating system.
+
+2. Next, start both **Apache** and **MySQL**, then click on **Admin** for MySQL, this should launch phpMyAdmin in your web browser.
+
+3. Click on 'New' in the top-left, and for your Database name put in bym-db. Then click the 'Create' button.
+
+4. Next, run the following commands within your `./server` directory of the project:
 
 ```bash
 npm run db:init
 ```
-This command should generate a `database` folder with a Migration and snapshot file, and the database file itself, located at `server/src/database`
+This command should generate a `database` folder with a Migration and snapshot file, located at `server/src/database`
+<br>
+<br>
+<br>
 
-2. Download a SQL editor and database management tool of your preference, we like to use [Beekeeper Studio](https://www.beekeeperstudio.io/).
+### _Optional for nicer viewing of data_
+1. Download a SQL editor and database management tool of your preference, we like to use [Beekeeper Studio](https://www.beekeeperstudio.io/).
 
-    - New Connection > Select a connection type > SQLite
+    - New Connection > Select a connection type > MariaDB
 
-    - When choosing a database file, select your `bym-db` file which should be in `server/src/database/bym-db`
+    - Input the following credentials:<br>
+
+      `Connection Type:` MariaDB
+
+      `Connection Mode:` Host & Port
+
+      `Host:` localhost
+
+      `User:` root
+
+      `Password:` _(Please leave this blank)_
+
+      `Default Database:` bym-db
 
     - You can provide a 'Connection Name' and you should now be able to connect successfully.
 
@@ -51,8 +83,3 @@ This command should generate a `database` folder with a Migration and snapshot f
     - Finally, start the server, run the game and once loaded, refresh the database to see populated data within the tables, example:
 
 ![Image](https://i.imgur.com/0paWUeT.png)
-
-
-Taking a backup:
-
-We are using sqlite as our DB so to take a backup you can simply copy `bym-db` and rename it to `bym-db.bak`, `bym-db2.bak` etc. Whichever is names `bym-db` will be used as the currently active database
