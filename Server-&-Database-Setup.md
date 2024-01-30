@@ -74,7 +74,7 @@ This command should generate a `database` folder with a Migration and snapshot f
 
       `Password:` _(Please leave this blank)_
 
-      `Default Database:` bym-db
+      `Default Database:` bym
 
     - You can provide a 'Connection Name' and you should now be able to connect successfully.
 
