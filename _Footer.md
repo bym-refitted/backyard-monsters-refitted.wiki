@@ -1,1 +1,1 @@
-Donate to the development of this project at: [https://bymrefitted.com](https://bymrefitted.com)
+Donate to the development of this project at: [https://bymrefitted.com](https://bymrefitted.com/donations/checkout)
