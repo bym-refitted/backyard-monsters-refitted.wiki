@@ -13,7 +13,7 @@ We have adopted a range of tools for this project that we believe are suitable a
 > Koa.js
 
 #### Database
-> SQLite
+> MariaDB
 
 > MikroORM
 
