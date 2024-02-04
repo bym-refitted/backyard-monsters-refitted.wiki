@@ -45,7 +45,7 @@ For our current database implementation, we have adopted [MariaDB](https://maria
 
 2. Next, start both **Apache** and **MySQL**, then click on **Admin** for MySQL, this should launch phpMyAdmin in your web browser.
 
-3. Click on 'New' in the top-left, and for your Database name put in bym-db. Then click the 'Create' button.
+3. Click on 'New' in the top-left, and for your Database name put in bym. Then click the 'Create' button.
 
 4. Next, run the following commands within your `./server` directory of the project:
 
