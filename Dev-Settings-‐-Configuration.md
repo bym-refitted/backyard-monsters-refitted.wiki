@@ -7,6 +7,8 @@ The game settings located at `./server/src/config/DevSettings.ts` is a configura
 logMissingAssets: false,
 // Determines whether the tutorial phase of the game should be active or not.
 skipTutorial: true,
+// Unlocks all in-game event unlockable rewards
+unlockAllEventRewards: false,
 // Enable or disable the maproom
 maproom: false,
 // Enable or disable inferno
