@@ -1,4 +1,5 @@
-The game settings located at `./server/src/config/DevSettings.ts` is a configuration file containing flags that improve the development process, by allowing developers to enable and disable features within the client. All flags and their descriptions are listed below:
+The game settings located at `./server/src/config/DevSettings.ts` is a configuration file containing flags that improve the development process, by allowing developers to enable and disable features within the client. For some of these flags, including loading of dev bases or rewards, you will need to wipe your database. All flags and their descriptions are listed below:
+
 
 <br>
 
