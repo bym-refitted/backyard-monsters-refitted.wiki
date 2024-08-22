@@ -27,41 +27,6 @@ https://github.com/jindrapetrik/jpexs-decompiler/releases
 
 3. Open the codebase in VScode, and navigate to:<br>
 **`View > Command Palette > ActionScript: Select Workspace SDK > Add more SDKs to this list`**
-<br><br>
+<br>
+
 - Select your Apache Flex installation from the dropdown
-
-<br>
-You should now see a .vscode folder in your project directory with a settings.json file which points to your Flex SDK installation like so:
-
-```json
-{
-    "as3mxml.sdk.framework": "c:\\Flex_SDK\\Flex_4.16.1_AIR_50.2"
-}
-```
-<br>
-
-
-
-4. Open your flex-config.xml file located in:
-```bash
-C:/YOUR_FLEX_INSTALLATION/frameworks/flex-config
-```
-<br>
-
-5. Modify the following values if not changed already:
-```xml 
-<swf-version>11</swf-version>
-
-<external-library-path>
-   <path-element>
-      C:/YOUR_FLEX_INSTALLATION/frameworks/libs/player/16.0/playerglobal.swc
-   </path-element>
-</external-library-path>
-
-<library-path>
-   <path-element>
-      C:/MoonshineSDKs/Flex_SDK/Flex_4.16.1_AIR_50.2/frameworks/libs/player/16.0
-   </path-element>
-</library-path>
-```
-**NOTE:** If the player and 16.0 directories do not exist create them like the above, and place your playerglobal.swc inside. You can find playerglobal.swc in the project root directory or download it [here](https://github.com/nexussays/playerglobal/tree/master/16.0).
