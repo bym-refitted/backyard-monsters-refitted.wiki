@@ -30,7 +30,7 @@ An alternative option which is far superior for debugging and contributions to t
 
 <br>
 
-3. Open the codebase in VScode, and navigate to:<br>
+3. Open the codebase in VSCode, and navigate to:<br>
 **`View > Command Palette > ActionScript: Select Workspace SDK > Add more SDKs to this list`**
 
 - Select your Apache Flex installation from the dropdown
