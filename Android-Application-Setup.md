@@ -42,3 +42,16 @@ If successful, a working APK should be generated in the `android/apk/` directory
 
 ## Troubleshooting
 This setup is very specific and therefore any version mismatches in the prerequisites outlined, can cause compilation errors. Ideally, you should have Java 11 installed and configured correctly, your paths setup correctly, and ensure that you have installed Android 13 (33) via the SDK Manager in Android Studio. This discussion [here](https://github.com/airsdk/Adobe-Runtime-Support/discussions/2820#discussioncomment-6973411) may help with troubleshooting.
+
+<br>
+
+## Compatibility 
+| **Feature**  | **ARMv8 (ARM64)**  | **x64 (x86-64)** |
+| :------------ |:--------------- | :----- |
+| Architecture  | RISC (Reduced Instruction Set Computing) | CISC (Complex Instruction Set Computing) |
+| Instruction Set | ARMv8-A (AArch64) | x86-64 |
+| Performance | Highly optimized for low power and mobile devices | High performance for desktops and servers but less power efficient |
+| Energy Efficiency | More energy efficient, designed for mobile devices | Generally less efficient in mobile devices but powerful |
+| Adoption in Android | Predominant, most Android devices use ARM64 | Niche, mainly used in emulators and select Intel devices |
+| Binary Compatibility | Uses `arm64-v8a` ABI | Uses `x86_64` ABI |
+| Support | Wide support in modern Android devices | Limited support in Android (mostly older Intel devices and emulators) |
