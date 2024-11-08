@@ -33,4 +33,6 @@ If successful, a working APK should be generated in the `android/apk/` directory
 ![image](https://github.com/user-attachments/assets/6f9051ec-82e6-4668-a412-2bf6f3b6c4ad)
 
 <br>
-## Setup
+
+## Troubleshooting
+This setup is very specific and therefore any version mismatches in the prerequisites outlined, can cause compilation errors. Ideally, you should have Java 11 installed and configured correctly, your paths setup correctly, and ensure that you have installed Android 13 (33) via the SDK Manager in Android Studio. This discussion [here](https://github.com/airsdk/Adobe-Runtime-Support/discussions/2820#discussioncomment-6973411) may help with troubleshooting.
