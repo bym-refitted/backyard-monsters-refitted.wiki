@@ -30,9 +30,11 @@ You will then be prompted to create a new password and register some basic infor
 
 5. Finally, generate your Android APK using the following command:
 ```bash
-adt -package -target apk-captive-runtime -storetype pkcs12 -keystore android/bymr.keystore android/apk/BYMRefitted.apk android/bym-refitted.xml android/apk/bymr-android.swf android/icons/icon36.png android/icons/icon48.png android/icons/icon72.png
+adt -package -target apk-captive-runtime -arch armv8 -storetype pkcs12 -keystore android/bymr.keystore android/apk/BYMRefitted.apk android/bym-refitted.xml android/apk/bymr-android.swf android/icons/icon36.png android/icons/icon48.png android/icons/icon72.png
 ```
-If successful, a working APK should be generated in the `android/apk/` directory
+If successful, a working APK should be generated in the `android/apk/` directory.
+
+**Note:** We are currently targeting `arm64-v8a` devices.
 
 ![image](https://github.com/user-attachments/assets/6f9051ec-82e6-4668-a412-2bf6f3b6c4ad)
 
