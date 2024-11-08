@@ -16,7 +16,11 @@
 
 <br>
 
-3. To generate a keystore, navigate into the root project directory of the Backyard Monsters Refitted repo, and run the following command:
+3. It is important to note, that you must have the SWF file `bymr-android.swf` inside the `apk` directory. It must go in here so that it can be bundled into the APK when you run the following commands.
+
+<br>
+
+4. To generate a keystore, navigate into the root project directory of the Backyard Monsters Refitted repo, and run the following command:
 ```bash
 keytool -genkeypair -v -keystore android/bymr.keystore -keyalg RSA -keysize 2048 -validity 138920 -alias my-key-alias\n
 ```
@@ -24,7 +28,7 @@ You will then be prompted to create a new password and register some basic infor
 
 <br>
 
-4. Next, generate your Android APK using the following command:
+5. Next, generate your Android APK using the following command:
 ```bash
 adt -package -target apk-captive-runtime -storetype pkcs12 -keystore android/bymr.keystore android/apk/BYMRefitted.apk android/bym-refitted.xml android/apk/bymr-android.swf android/icons/icon36.png android/icons/icon48.png android/icons/icon72.png
 ```
