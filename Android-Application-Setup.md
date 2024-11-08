@@ -16,7 +16,7 @@
 
 <br>
 
-3. It is important to note, that you must have the SWF file `bymr-android.swf` inside the `apk` directory. It must go in here so that it can be bundled into the APK when you run the following commands.
+3. It is important to note, that you must have the SWF file `bymr-android.swf` inside the `apk` directory at this point. It must go in here so that it can be bundled into the APK when you run the following commands.
 
 <br>
 
