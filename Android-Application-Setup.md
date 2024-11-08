@@ -1,1 +1,31 @@
-ToDo: Add documentation
+## Prerequisites
+- Adobe Air SDK
+- Java 11
+- Android Studio
+- Android SDK version 33 (android "tiramisu")
+
+## Setup
+
+1. To begin, you will need to install the [Adobe Air SDK](https://airsdk.harman.com/download). Accept their terms & conditions, and download "AIR SDK for Flex Developers"
+
+<br>
+
+2. Once downloaded, you can navigate to your installation directory and look inside the `bin` folder, where you will find a `adt` binary. Add this to your Environment Variables PATH, and restart any terminals you have open.
+
+<br>
+
+3. To generate a keystore, navigate into the root project directory of the Backyard Monsters Refitted repo, and run the following command:
+```bash
+keytool -genkeypair -v -keystore android/bymr.keystore -keyalg RSA -keysize 2048 -validity 138920 -alias my-key-alias\n
+```
+You will then be prompted to create a new password and register some basic information for your bundle. If completed successfully, you will see that a `bymr.keystore` file was generated.
+
+<br>
+
+4. Next, generate your Android APK using the following command:
+```bash
+adt -package -target apk-captive-runtime -storetype pkcs12 -keystore android/bymr.keystore android/apk/BYMRefitted.apk android/bym-refitted.xml android/apk/bymr-android.swf android/icons/icon36.png android/icons/icon48.png android/icons/icon72.png
+```
+If successful, a working APK should be generated in the `android/apk/` directory
+
+![image](https://github.com/user-attachments/assets/6f9051ec-82e6-4668-a412-2bf6f3b6c4ad)
