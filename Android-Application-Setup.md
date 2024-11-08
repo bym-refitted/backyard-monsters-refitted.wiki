@@ -31,3 +31,6 @@ adt -package -target apk-captive-runtime -storetype pkcs12 -keystore android/bym
 If successful, a working APK should be generated in the `android/apk/` directory
 
 ![image](https://github.com/user-attachments/assets/6f9051ec-82e6-4668-a412-2bf6f3b6c4ad)
+
+<br>
+## Setup
