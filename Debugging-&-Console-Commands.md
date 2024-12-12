@@ -19,6 +19,7 @@ In `DevSettings.ts` we can enabled `debugMode` - this flag enables a debug devel
 ```js
 print("This is a bring statement in BASE.as");
 ```
+<br>
 
 ## Console Commands
 The client has some built-in console commands which can be executed from the debug console:
