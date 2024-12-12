@@ -1,4 +1,6 @@
-In terms of deployment and how you want to configure your server, we will leave that up to you. We do not provide dedicated support on how to deploy this application, as there are many different methods and server architectures. In our case, we are using a VPS running Ubuntu with Node version 18.6, with a  reverse proxy to port `443` to enable `HTTPS`. We are also using Cloudflare CDN for our assets, however, this is not a hard requirement.
+In terms of deployment and how you want to configure your server, we will leave that up to you. We do not provide dedicated support on how to deploy this application, as there are many different methods and server architectures. 
+
+In our case, we are using a VPS running Ubuntu with Node version 18.6, with a  reverse proxy to port `443` to enable `HTTPS`. We are also using Cloudflare CDN for our assets, however, this is not a hard requirement.
 
 Follow the steps that are outlined in [Server & Database Setup](https://github.com/bym-refitted/backyard-monsters-refitted/wiki/Server-&-Database-Setup) in order to get setup with the server. 
 
