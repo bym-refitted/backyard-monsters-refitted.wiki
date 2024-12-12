@@ -18,7 +18,7 @@ We have adopted a range of tools for this project that we believe are suitable a
 > MikroORM
 
 #### Client
-> JPEXS Flash Decompiler v.18.5.0 and above.
+> JPEXS Flash Decompiler (latest)
 
 > Apache Flex SDK v.14.16.0 and higher
 
