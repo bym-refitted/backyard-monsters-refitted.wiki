@@ -10,7 +10,7 @@ We have adopted a range of tools for this project that we believe are suitable a
 
 > TypeScript
 
-> Koa.js
+> KoaJS
 
 #### Database
 > MariaDB
