@@ -6,7 +6,7 @@ This developer documentation is designed to provide you with comprehensive insig
 We have adopted a range of tools for this project that we believe are suitable and best fit our use-case for the development of Backyard Monsters Refitted, these however, can change at anytime. We highly recommend to adopt the same environment and install the necessary components:
 
 #### Server
-> Node 18.13.0 and above.
+> Node 18.16.0
 
 > TypeScript
 
