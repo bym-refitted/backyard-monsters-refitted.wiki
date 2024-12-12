@@ -3,21 +3,50 @@ The game settings located at `./server/src/config/DevSettings.ts` is a configura
 
 <br>
 
-```typescript
-// Enable to see the missing server assets within the logs
-logMissingAssets: false,
-// Determines whether the tutorial phase of the game should be active or not.
-skipTutorial: true,
-// Unlocks all in-game event unlockable rewards
-unlockAllEventRewards: false,
-// Enable or disable the maproom
-maproom: false,
-// Enable or disable inferno
+```js
+/*
+* Enable or disable the MapRoom on the server.
+*/
+maproom: true,
+
+/*
+* Enable or disable Inferno on the server.
+*/
 inferno: false,
-// Setting this to true will load a developer sandbox base ready for testing.
-devSandbox: false
-// Setting this to true will load an original 2020 base, with additional debug data.
-debugSandbox: false,
+
+/*
+* Set the default amount of shiny on the user's account.
+* Must be set before creating creating a new record.
+*/
+shiny: 1000,
+
+/*
+* Enable or disable the debug console. Requires a client restart.
+* A list of all available commands can be found in `ConsoleCommands.as`
+*/
+debugMode: false,
+
+/*
+* Inserts a sandbox test base into the database, with all buildings placed.
+* Must be set before creating creating a new record.
+*/
+devSandbox: false,
+
+/*
+* Logs all missing assets and their paths to the server console.
+*/
+logMissingAssets: false,
+
+/*
+* Sets whether the user's account should receive all unlockable event rewards.
+* Must be set before creating creating a new record.
+*/
+unlockAllEventRewards: false,
+
+/*
+* Sets whether the tutorial phase of the game is enabled or disabled.
+*/
+skipTutorial: false,
 ```
 
 You can find the data for sandbox bases in `./server/src/bases/`
