@@ -13,7 +13,7 @@ LOGGER.Log("err", "We ran into an issue here");
 ```
 <br>
 
-## Client-side logging
+## Client console
 In `DevSettings.ts` we can enabled `debugMode` - this flag enables a debug developer console on the client which can be enabled by pressing the `>` (not the arrow keys) key on the keyboard, or in other cases the tilde key. This gives us direct access to `print()` statements on the client. An example:
 
 ```js
