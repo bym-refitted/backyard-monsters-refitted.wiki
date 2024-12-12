@@ -1,4 +1,6 @@
-Follow the steps that are outlined in [Server & Database Setup](https://github.com/bym-refitted/backyard-monsters-refitted/wiki/Server-&-Database-Setup) in order to get setup with the server. In terms of deployment and configuration on your server, we will leave that up to you. In our case, we reverse proxy to port `443` to enable `HTTPS`.
+Follow the steps that are outlined in [Server & Database Setup](https://github.com/bym-refitted/backyard-monsters-refitted/wiki/Server-&-Database-Setup) in order to get setup with the server. 
+
+In terms of deployment and configuration on your server, we will leave that up to you. In our case, we reverse proxy to port `443` to enable `HTTPS`.
 
 ## Pointing the client to your server
 
