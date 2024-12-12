@@ -1,4 +1,7 @@
-The following keys are used to configure a single cell on the World Map v2. In this example, we are showing all the keys related to a user's home cell, however, some of these keys may not be applicable for wild monster bases and/or outposts. You can find the World Map v2 directory at `server/src/controllers/worldmap/v2`
+## User Cell
+The following properties are used to define a user-owned cell on the world map. 
+
+File location: `server/src/controller/maproom/v2/cells/userCell.ts`
 
 ```typescript
 // User ID
