@@ -14,6 +14,8 @@ We have adopted a range of tools for this project that we believe are suitable a
 
 > Redis
 
+> Docker
+
 #### Database
 > MariaDB
 
