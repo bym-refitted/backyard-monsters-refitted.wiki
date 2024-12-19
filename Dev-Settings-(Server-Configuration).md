@@ -16,7 +16,7 @@ inferno: false,
 
 /*
 * Set the default amount of shiny on the user's account.
-* Must be set before creating creating a new record.
+* Must be set before creating a new record.
 */
 shiny: 1000,
 
