@@ -73,7 +73,7 @@ This command should generate a `database` folder with a Migration and snapshot f
 <br>
 
 ## Redis Setup
-We are using Redis on our server to store user token's, for quick access.
+We are using Redis on our server to store user token's, for efficient read/writes.
 
 - To begin, download [redis-windows](https://github.com/redis-windows/redis-windows/releases), and select the `cygwin.zip` one (not the service)
 
