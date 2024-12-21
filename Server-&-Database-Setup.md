@@ -18,24 +18,7 @@ We are running a [Koa](https://koajs.com/) application using [Node.js](https://n
 
 If everything runs fine (without error), you can open the admin dashboard at http://localhost:3001
 
-The default configuration will work fine but should you wish to modify it, the settings are in the `.env` file. The details for the variables and their respective values are as follows:
-- **`PORT:`** is used to set your port on localhost, by default we use `3001`. Must be a number.
-
-- **`SECRET_KEY:`** is a token used in accordance with JWT (JSON Web Token) which is used for token authentication. This is generated automatically on first run by the application but should you wish to generate the key manually, you would execute the command `node -p -e "crypto.randomBytes(32).toString('hex')"`. This will generate the token that will be used for signing the JWT. Is a 64 character string.
-
-- **`SESSION_LIFETIME:`** is used to specify how long until a JWT is no longer valid. By default we use 30 days for production (30d), but this can be brought down for development purposes. Must be a number (seconds) or a string with a number followed by a time unit (Ex. 30m = 30 minutes, 30d = 30 days, 30 = 30 seconds) for details of all the variations, refer to https://www.npmjs.com/package/jsonwebtoken#jwtsignpayload-secretorprivatekey-options-callback
-
-- **`ENV:`** this determines the environment in which your application is executing in, by default it is set to local.
-
-- **`DB_NAME:`** the name of your database.
-
-- **`DB_HOST:`** the hostname.
-
-- **`DB_PORT:`** the port your database is running on (3306 is default for MySQL).
-
-- **`DB_USER:`** the database user. Default is root for local.
-
-- **`DB_PASSWORD:`** the database password. Default is an empty field for local.
+The default configuration will work fine but should you wish to modify it, the environment variables are located in the `.env` file.
 
 <br />
 
@@ -86,3 +69,16 @@ This command should generate a `database` folder with a Migration and snapshot f
     - Finally, start the server, run the game and once loaded, refresh the database to see populated data within the tables, example:
 
 ![Image](https://i.imgur.com/0paWUeT.png)
+
+<br>
+
+## Redis Setup
+We are using Redis on our server to store user token's, for quick access.
+
+- To begin, download [redis-windows](https://github.com/redis-windows/redis-windows/releases), and select the `cygwin.zip` one (not the service)
+
+- Once downloaded, extract the contents to a folder of your choice, preferably your Desktop.
+
+- Open the folder and double-click (run) the `redis-server.exe` file. This will run the Redis service in the background.
+
+![image](https://github.com/user-attachments/assets/5c27941f-dcc6-4935-9342-4a3ffe51072c)
