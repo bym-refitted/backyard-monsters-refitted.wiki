@@ -43,7 +43,7 @@ This command should generate a `database` folder with a Migration and snapshot f
 <br>
 <br>
 
-## BeeKeeper Setup (DBMS)
+## DBMS Setup
 1. Download a SQL editor and database management tool of your preference, we like to use [Beekeeper Studio](https://www.beekeeperstudio.io/).
 
     - New Connection > Select a connection type > MariaDB
