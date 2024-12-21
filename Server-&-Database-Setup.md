@@ -68,7 +68,7 @@ This command should generate a `database` folder with a Migration and snapshot f
 
     - Finally, start the server, run the game and once loaded, refresh the database to see populated data within the tables, example:
 
-![Image](https://i.imgur.com/0paWUeT.png)
+![image](https://github.com/user-attachments/assets/d2d2e00b-3b19-479a-8453-50e36b05781f)
 
 <br>
 
