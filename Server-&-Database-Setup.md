@@ -2,7 +2,7 @@
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v0gLqgpe0xE/0.jpg)](https://www.youtube.com/watch?v=v0gLqgpe0xE)
 
 ## Server Setup
-We are running a [Koa](https://koajs.com/) application using [Node.js](https://nodejs.org/en) with [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
+We are running a [Node.js](https://nodejs.org/en) web server with [Koa](https://koajs.com/) using [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
 
 1. Open a terminal inside the server directory: <code>cd server</code>
 
