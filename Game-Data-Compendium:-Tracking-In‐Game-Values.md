@@ -1,7 +1,7 @@
 This page has been created as a hub to document important in-game values and their representations. These values all come from the original client files.
 
 ## Monster Values
-```ts
+```txt
 // Overworld Monsters
 C1 = Pokey
 C2 = Octo-Ooze
