@@ -1,4 +1,4 @@
-This page has been created as a hub to document important in-game values and their representations. These values all come from the original client files.
+This page has been created as a hub to document and track important in-game values and their meanings. These values are taken from the game client.
 
 ## Monster Values
 ```txt
