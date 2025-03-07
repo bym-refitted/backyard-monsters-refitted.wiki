@@ -15,6 +15,11 @@ maproom: true,
 inferno: false,
 
 /*
+* Enable or disable the Inferno MapRoom on the server.
+*/
+infernoMaproom: false,
+
+/*
 * Set the default amount of shiny on the user's account.
 * Must be set before creating a new record.
 */
@@ -33,6 +38,12 @@ debugMode: false,
 devSandbox: false,
 
 /*
+* Inserts an Inferno sandbox test base into the database, with all buildings placed.
+* Must be set before creating a new record.
+*/
+infernoSandbox: false,
+
+/*
 * Logs all missing assets and their paths to the server console.
 */
 logMissingAssets: false,
@@ -42,6 +53,11 @@ logMissingAssets: false,
 * Must be set before creating creating a new record.
 */
 unlockAllEventRewards: false,
+
+/*
+* Sets whether the descent into Inferno should be enabled or disabled.
+*/
+skipDescent: false,
 
 /*
 * Sets whether the tutorial phase of the game is enabled or disabled.
