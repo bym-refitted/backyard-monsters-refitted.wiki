@@ -4,6 +4,7 @@ This page has been created as a hub to document important in-game values and the
 ```txt
 Overworld Monsters:
 ___________________
+
 C1 = Pokey
 C2 = Octo-Ooze
 C3 = Bolt
@@ -25,6 +26,7 @@ C19 = Rezghul
 
 Inferno:
 ___________________
+
 IC1 = Spurtz
 IC2 = Zagnoid
 IC3 = Malphus
