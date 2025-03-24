@@ -37,3 +37,13 @@ IC6 = Grokus
 IC7 = Sabnox
 IC8 = King Wormzer
 ```
+<br>
+
+## Champion Values
+```txt
+type 1 (t1) or guardian 1 (G1) = Gorgo
+type 2 (t2) or guardian 2 (G2) = Drull 
+type 3 (t3) or guardian 3 (G3) = Fomor
+type 4 (t4) or guardian 4 (G4) = Korath
+type 5 (t2) or guardian 5 (G5) = Krallen
+```
