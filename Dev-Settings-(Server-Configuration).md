@@ -63,6 +63,17 @@ skipDescent: false,
 * Sets whether the tutorial phase of the game is enabled or disabled.
 */
 skipTutorial: false,
+
+/**
+* Sets the type of messages that are allowed to be sent by the client.
+*/
+allowedMessageType: {
+  message: true,
+  trucerequest: false,
+  truceaccept: false,
+  trucereject: false,
+  migraterequest: false,
+}
 ```
 
 You can find the data for sandbox bases in `./server/src/bases/`
