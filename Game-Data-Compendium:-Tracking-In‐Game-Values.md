@@ -22,6 +22,7 @@ C14 = Teratorn
 C15 = Zafreeti
 C16 = Vorg
 C17 = Slimeattikus
+C18 - Slimeattikus Mini
 C19 = Rezghul
 C200 = AILooter1 (Looter)
 
