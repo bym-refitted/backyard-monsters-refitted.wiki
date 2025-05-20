@@ -1,4 +1,4 @@
-## Compiling via JPEXS
+## Recomp via JPEXS
 Currently, the most stable and recommended method to compile the client is by leveraging [JPEXS Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/releases). This tool allows for decompilation of the SWF binary and modification/patches directly.
 
 1. Download and install the JPEXS Flash Decompiler tool here:
@@ -16,7 +16,7 @@ https://github.com/jindrapetrik/jpexs-decompiler/releases
 
 <br />
 
-## Compiling via VSCode
+## Recomp via VSCode
 An alternative option which is far superior for debugging and contributions to the codebase, is compilation via our code editor of choice, [VSCode](https://code.visualstudio.com/download), which provides Intellisense and other major features of a standard IDE for fast and seamless development.
 
 **Warning:** The major drawback about using VSCode to compile the client is, that the recompilation of a decompiled source from JPEXS is not stable, as the tool has it's own library for how to recompile and interpret AS3. Therefore as a result, issues which are not present in JPEXS, may be present when compiling and playing the game via VSCode.
