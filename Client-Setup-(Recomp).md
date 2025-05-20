@@ -1,5 +1,5 @@
 ## Recomp via JPEXS
-Currently, the most stable and recommended method to compile the client is by leveraging [JPEXS Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/releases). This tool allows for decompilation of the SWF binary and modification/patches directly.
+Currently, the most stable and recommended method to recompile the client is by leveraging [JPEXS Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/releases). This tool allows for decompilation of the SWF binary and modification/patches directly.
 
 1. Download and install the JPEXS Flash Decompiler tool here:
 https://github.com/jindrapetrik/jpexs-decompiler/releases
