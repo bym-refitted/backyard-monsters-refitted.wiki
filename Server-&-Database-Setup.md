@@ -1,3 +1,5 @@
+# ‼️ THIS PAGE IS OUTDATED AND WILL BE UPDATED SOON ‼️
+
 ## Tutorial
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v0gLqgpe0xE/0.jpg)](https://www.youtube.com/watch?v=v0gLqgpe0xE)
 
