@@ -204,6 +204,6 @@ docker compose up -d
 
 ## Connecting Your Game Client
 
-Once the server is running, use the latest release of the SWF file or compile it manually to connect to:
+Once the server is running, use the latest local release of the SWF file or compile it manually to connect to:
 - **Development**: `http://localhost:3001`
 - **Production**: Your configured domain/IP address
