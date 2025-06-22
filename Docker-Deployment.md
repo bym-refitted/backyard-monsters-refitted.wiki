@@ -1,8 +1,10 @@
-### 🐳 Docker Deployment
+# 🐳 Docker Deployment
 
 You can deploy the server using Docker with our docker-compose configuration, supporting both local development and production environments.
 
-#### Deployment Components
+<br>
+
+## Deployment Components
 
 The deployment includes the following containerized services:
 
@@ -12,12 +14,38 @@ The deployment includes the following containerized services:
 - 🔧 **pgAdmin 4**: Web-based PostgreSQL administration interface (development only)
 - ⚙️ **Database Initialization**: Dedicated service for one-time database setup and migrations
 
-#### Prerequisites
+<br>
 
-1. **Install Docker** (version 20.10+ recommended)
-2. **Install Docker Compose** (version 2.0+ recommended)
+## Prerequisites
 
-#### Setting It Up
+##### For All Platforms:
+1. **Install Docker Desktop** (includes Docker Compose)
+   - **Download**: Visit [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/)
+
+##### Windows-Specific Requirements:
+Docker Desktop handles most setup automatically, but you may need to:
+
+**System Requirements:**
+- Windows 10 64-bit (version 1903+) or Windows 11
+- At least 4GB RAM (8GB+ recommended for your game server)
+
+**If Docker Desktop fails to start:**
+1. **Check Virtualization**: Open Task Manager → Performance → CPU. Look for "Virtualization: Enabled"
+   - If disabled, you'll need to enable it in your computer's BIOS/UEFI settings
+2. **Enable Windows Features** (if not automatically enabled):
+   - Open "Turn Windows features on or off"
+   - Enable: "Windows Subsystem for Linux" and "Virtual Machine Platform"
+   - Restart your computer
+
+**Quick Test**: After installing Docker Desktop, open Command Prompt and run:
+```cmd
+docker --version
+```
+If this shows a version number, you're ready to go!
+
+<br>
+
+## Setting It Up
 
 ##### 1. Environment Configuration
 
@@ -63,7 +91,9 @@ Production deployment features:
 - pgAdmin disabled for security
 - Optimized resource limits and restart policies
 
-#### Verification
+<br>
+
+## Verification
 
 After deployment, verify your services:
 
@@ -77,7 +107,9 @@ After deployment, verify your services:
 - **API Server**: Visit http://localhost (port 80) to confirm the API is online
 - **Service Status**: Check all services with `docker compose ps`
 
-#### Database Management
+<br>
+
+## Database Management
 
 The database is automatically initialized on first startup. To manually run database operations:
 
@@ -91,8 +123,9 @@ docker compose exec db psql -U postgres -d bym
 # View database logs
 docker compose logs db
 ```
+<br>
 
-#### Development Features
+## Development Features
 
 ##### Hot Reload
 
@@ -108,7 +141,9 @@ All services have configured resource limits to prevent system overload:
 - Redis: 128MB memory limit
 - pgAdmin: 256MB memory limit
 
-#### Maintenance Commands
+<br>
+
+## Maintenance Commands
 
 ```bash
 # View service status
@@ -133,7 +168,9 @@ docker compose pull
 docker compose up -d
 ```
 
-#### Troubleshooting
+<br>
+
+## Troubleshooting
 
 **Common Issues:**
 
@@ -153,7 +190,9 @@ docker compose up -d
    - Ensure Docker has necessary permissions on your system
    - Check file ownership in mounted volumes
 
-#### Security Notes
+<br>
+
+## Security Notes
 
 - **Never use default credentials in production**
 - **Always use HTTPS in production** (configure reverse proxy like nginx)
@@ -161,7 +200,9 @@ docker compose up -d
 - **Regularly backup your database** using `pg_dump`
 - **Monitor your containers** for security updates
 
-#### Connecting Your Game Client
+<br>
+
+## Connecting Your Game Client
 
 Once the server is running, use the latest release of the SWF file or compile it manually to connect to:
 - **Development**: `http://localhost:3001`
