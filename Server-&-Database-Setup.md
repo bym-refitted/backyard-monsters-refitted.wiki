@@ -1,8 +1,5 @@
 # ‼️ THIS PAGE IS OUTDATED AND WILL BE UPDATED SOON ‼️
 
-## Tutorial
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v0gLqgpe0xE/0.jpg)](https://www.youtube.com/watch?v=v0gLqgpe0xE)
-
 ## Server Setup
 We are running a [Node.js](https://nodejs.org/en) web server with [Koa](https://koajs.com/) using [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
 
