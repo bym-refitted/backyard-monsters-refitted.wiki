@@ -51,7 +51,7 @@ If this shows a version number, you're ready to go!
 
 Create your `.env` environment file:
 ```bash
-cp .env.example .env
+cp example.env .env
 ```
 
 **Important**: The `.env` file contains default development values. **Never use these defaults in production** - update all credentials and secrets before deploying to production.
