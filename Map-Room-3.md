@@ -4,8 +4,6 @@ This document outlines the altitude (`min_alt` to `max_alt`) ranges in which eac
 
 ---
 
-## 🟢 Default Tile Set
-
 ### 🌿 Clover Tiles (Low Altitude Vegetation)
 | Tile # | Filename       | Altitude Range  |
 |--------|----------------|-----------------|
