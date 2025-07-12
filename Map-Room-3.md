@@ -1,4 +1,18 @@
-# 🌍 Map Room 3 Tile Set Altitude Ranges
+### 📐 Cell Types
+
+The list of cell types that are identified by their **`b`** value on the Map Room 3 `cellData` object:
+
+| Value | Cell Type           | Description                                         |
+|----------------|---------------------|-----------------------------------------------------|
+| 100            | Empty               | A regular, unoccupied map tile                      |
+| 101            | Main Yard           | A player’s homebase               |
+| 102            | Resource Outpost    | A resource outpost            |
+| 103            | Stronghold          | A stronghold outpost |
+| 104            | Fortification       | A fortification defender outpost |
+
+<br>
+
+### 🌍 Cell Altitude Ranges
 
 This document outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image appears in the **MapRoom3** world. Tiles are grouped by theme, and ranges are inclusive of `min_alt` and exclusive of `max_alt`.
 
