@@ -4,7 +4,7 @@ The list of cell types that are identified by their **`b`** value on the `cellDa
 
 | Value | Cell Type           | Description                                         |
 |----------------|---------------------|-----------------------------------------------------|
-| 100            | Empty               | A regular, unoccupied map tile                      |
+| 100            | Empty               | An unoccupied map tile used by Wild Monsters                    |
 | 101            | Main Yard           | A player’s homebase               |
 | 102            | Resource Outpost    | A resource outpost            |
 | 103            | Stronghold          | A stronghold outpost |
