@@ -84,11 +84,3 @@ This special tile set is used in specific zones like the "Inferno" area.
 - **Border/Inferno tiles** share the same final range: `99 ≤ h < 100`.
 
 ---
-
-## 📁 Default Background
-
-- **Filename**: `background.jpg`
-- **Path**: `worldmap/background.jpg`
-- Loaded dynamically alongside tile sets.
-
----
