@@ -111,7 +111,7 @@ Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image a
 
 ---
 
-### 🟩 Border Plant Tiles (Map Border / Maximum Altitude)
+### 🟩 Border Plant Tiles
 | Tile # | Filename           | Altitude Range  |
 |--------|--------------------|-----------------|
 | 24     | `borderplant01.png` | 99 ≤ h < 100    |
