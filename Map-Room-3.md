@@ -1,6 +1,6 @@
 ### 📐 Cell Types
 
-The list of cell types that are identified by their **`b`** value on the Map Room 3 `cellData` object:
+The list of cell types that are identified by their **`b`** value on the `cellData` object. More information can be found in `MapRoom3CellGraphic.as`
 
 | Value | Cell Type           | Description                                         |
 |----------------|---------------------|-----------------------------------------------------|
