@@ -1,4 +1,4 @@
-# 🐳 Docker Deployment
+# 🐳 Docker
 
 You can deploy the server using Docker with our docker-compose configuration, supporting both local development and production environments.
 
