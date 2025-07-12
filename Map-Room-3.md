@@ -33,7 +33,7 @@ Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image a
 
 ---
 
-### 🌿 Clover Tiles (Low Altitude Vegetation)
+### 🌿 Clover Tiles
 | Tile # | Filename       | Altitude Range  |
 |--------|----------------|-----------------|
 | 1      | `clover01.png` | 32 ≤ h < 35     |
@@ -45,7 +45,7 @@ Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image a
 
 ---
 
-### 🍂 Brown Plant Tiles (Dry Mid-Altitude Vegetation)
+### 🍂 Brown Plant Tiles
 | Tile # | Filename           | Altitude Range  |
 |--------|--------------------|-----------------|
 | 7      | `brownplant01.png` | 50 ≤ h < 52     |
@@ -56,7 +56,7 @@ Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image a
 
 ---
 
-### 🌱 Green Plant Tiles (Lush Vegetation)
+### 🌱 Green Plant Tiles
 | Tile # | Filename           | Altitude Range  |
 |--------|--------------------|-----------------|
 | 12     | `greenplant01.png` | 60 ≤ h < 62     |
@@ -67,7 +67,7 @@ Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image a
 
 ---
 
-### 🌵 Spiky Plant Tiles (Rough Terrain)
+### 🌵 Spiky Plant Tiles
 | Tile # | Filename      | Altitude Range  |
 |--------|---------------|-----------------|
 | 17     | `spiky01.png` | 70 ≤ h < 71     |
