@@ -1,4 +1,4 @@
-# 🌍 MapRoom3 Tile Set Altitude Ranges
+# 🌍 Map Room 3 Tile Set Altitude Ranges
 
 This document outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image appears in the **MapRoom3** world. Tiles are grouped by theme, and ranges are inclusive of `min_alt` and exclusive of `max_alt`.
 
