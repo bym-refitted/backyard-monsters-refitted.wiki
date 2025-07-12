@@ -12,6 +12,21 @@ The list of cell types that are identified by their **`b`** value on the `cellDa
 
 <br>
 
+### 🧭 Base Relationships
+
+A list of relationship types between map bases.
+
+| Value | Relationship | Description                                |
+|-------|--------------|--------------------------------------------|
+| 0     | SELF         | The base belongs to the current player     |
+| 1     | ENEMY        | Hostile base controlled by another player  |
+| 2     | ALLY         | Friendly base (same faction or alliance)   |
+| 3     | NEUTRAL      | Unaligned base with no direct relationship |
+| 7     | NONE         | No known relationship                      |
+
+
+<br>
+
 ### 🌍 Cell Altitude Ranges
 
 This document outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image appears in the **MapRoom3** world. Tiles are grouped by theme, and ranges are inclusive of `min_alt` and exclusive of `max_alt`.
