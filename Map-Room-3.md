@@ -20,7 +20,7 @@ A list of relationship types between map bases.
 |-------|--------------|--------------------------------------------|
 | 0     | SELF         | The base belongs to the current player     |
 | 1     | ENEMY        | Hostile base controlled by another player  |
-| 2     | ALLY         | Friendly base (same faction or alliance)   |
+| 2     | ALLY         | Friendly base (e.g. alliance member)   |
 | 3     | NEUTRAL      | Unaligned base with no direct relationship |
 | 7     | NONE         | No known relationship                      |
 
