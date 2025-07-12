@@ -12,7 +12,7 @@ The list of cell types that are identified by their **`b`** value on the `cellDa
 
 <br>
 
-### 🧭 Base Relationships
+### 🧭 Cell Relationships
 
 A list of relationship types between map bases.
 
@@ -23,6 +23,35 @@ A list of relationship types between map bases.
 | 2     | ALLY         | Friendly base (e.g. alliance member)   |
 | 3     | NEUTRAL      | Unaligned base with no direct relationship |
 | 7     | NONE         | No known relationship                      |
+
+<br>
+
+### 🧩 Cell Data Structure
+
+Each map cell contains the following data fields:
+
+| Key   | Type    | Description |
+|-------|---------|-------------|
+| `uid`   | number  | User ID associated with the base |
+| `b`     | number  | Yard type (`EnumYardType`, e.g. 101 for main yard) |
+| `bid`   | number  | Base ID |
+| `x`     | number  | X coordinate on the map |
+| `y`     | number  | Y coordinate on the map |
+| `aid`   | number  | Alliance ID (0 if not in an alliance) |
+| `i`     | number  | Height / altitude index |
+| `n`     | string  | Player name |
+| `tid`   | number  | Tribe ID |
+| `l`     | number  | Base level |
+| `pl`    | number  | Player level |
+| `r`     | number  | Attack range |
+| `dm`    | number  | Damage value |
+| `rel`   | number  | Relationship to current player (`EnumBaseRelationship`) |
+| `lo`    | number  | Visibility lock (1 = invisible, 0 = visible) |
+| `fr`    | number  | Friend flag (1 = friend) |
+| `p`     | number  | Protection (1 = under protection) |
+| `d`     | number  | Destroyed flag (1 = destroyed) |
+| `t`     | number  | Truce flag (1 = under truce) |
+| `fbid`  | string  | Facebook ID (optional) |
 
 
 <br>
