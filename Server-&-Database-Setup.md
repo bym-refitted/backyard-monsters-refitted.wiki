@@ -4,7 +4,24 @@
   <img src="https://img.youtube.com/vi/DHnbft1AxIw/maxresdefault.jpg" alt="Watch the tutorial" width="600"/>
 </a>
 
+<br>
+
+## 🔧 Prerequisites
+
+Before proceeding with the setup, please ensure the following tools are installed:
+
+| Tool | Download Link | Notes |
+|------|---------------|-------|
+| **Git** | [git-scm.com/downloads](https://git-scm.com/downloads) | Required for cloning the repository and version control |
+| **PostgreSQL** | [postgresql.org/download](https://www.postgresql.org/download/) | Database server |
+| **pgAdmin** | Usually bundled with PostgreSQL | Optional but recommended database management tool |
+| **Redis** | [redis-windows releases](https://github.com/redis-windows/redis-windows/releases) | Choose the `cygwin.zip` version (not the service) |
+| **Node.js** | [nodejs.org](https://nodejs.org/en) | LTS version recommended |
+| **Beekeeper Studio** | [beekeeperstudio.io](https://www.beekeeperstudio.io/) | Optional database management tool |
+
 ---
+
+<br>
 
 ## 🗄️ Database Setup
 
@@ -74,7 +91,7 @@ Our backend is a [Node.js](https://nodejs.org/en) web server using [Koa](https:/
 
 <br>
 
-## 🛠️ DBMS Setup (Optional)
+## 🐝 Beekeeper Studio
 
 For managing your database, we recommend using Beekeeper Studio.
 
