@@ -1,32 +1,47 @@
-This developer documentation is designed to provide you with comprehensive insight and technical knowledge about the architecture, design and structure used for both the existing client application of Backyard Monsters Refitted and the implementation of the server-side logic that is used to provide the game with the necessary data. This documentation is a work-in-progress, and will be continuously improved and added to, as we learn more about the codebase.
+# Backyard Monsters Refitted - Developer Documentation
+
+This developer documentation provides comprehensive insight and technical knowledge about the architecture, design, and structure of both the client application and server-side implementation for Backyard Monsters Refitted.
+
+> 📝 **Note:** This documentation is a work-in-progress and will be continuously improved and expanded as we gain deeper understanding of the codebase.
 
 <br>
 
-## Tech Stack
-We have adopted a range of tools for this project that we believe are suitable and best fit our use-case for the development of Backyard Monsters Refitted, these however, can change at anytime. We highly recommend to adopt the same environment and install the necessary components:
+## 🛠️ Tech Stack
 
-#### Server
-> Node v22.14.0
+We have carefully selected a modern tech stack that best fits our development needs for Backyard Monsters Refitted. While these technologies may evolve over time, we strongly recommend setting up the same environment for optimal development experience.
 
-> TypeScript
+### Server Environment
 
-> KoaJS
+| Technology | Version | Purpose |
+|------------|---------|---------|
+| **Node.js** | v22.14.0 | Runtime environment |
+| **TypeScript** | Latest | Type-safe JavaScript development |
+| **KoaJS** | Latest | Web application framework |
+| **Redis** | Latest | In-memory data structure store |
+| **Docker** | Latest | Containerization platform |
 
-> Redis
+### Database Layer
 
-> Docker
+| Technology | Purpose |
+|------------|---------|
+| **PostgreSQL** | Primary database system |
+| **MikroORM** | Object-relational mapping |
 
-#### Database
-> MariaDB
+### Client Development
 
-> MikroORM
+| Tool | Version | Purpose |
+|------|---------|---------|
+| **JPEXS Flash Decompiler** | Latest | Flash file analysis and modification |
+| **Apache Flex SDK** | v4.16.0+ | ActionScript compilation framework |
+| **ActionScript 3 (AS3)** | - | Client-side programming language |
+| **Flash Player Content Debugger** | v32 | Development and debugging |
 
-#### Client
-> JPEXS Flash Decompiler (latest)
-
-> Apache Flex SDK v.14.16.0 and higher
-
-> ActionScript (AS3)
-
-> Flashplayer Content Debugger 32
 <br>
+
+## 🚀 Getting Started
+
+To begin development, ensure you have all the required tools and dependencies installed according to the versions specified above. Detailed setup instructions for each component will be provided in subsequent sections of this documentation.
+
+---
+
+*This documentation will be regularly updated with new sections covering installation guides, API references, architecture deep-dives, and development workflows.*
