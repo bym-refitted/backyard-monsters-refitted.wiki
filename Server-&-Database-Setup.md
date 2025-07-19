@@ -19,9 +19,8 @@ Before proceeding with the setup, please ensure the following tools are installe
 | **Node.js** | [nodejs.org](https://nodejs.org/en) | LTS version recommended |
 | **Beekeeper Studio** | [beekeeperstudio.io](https://www.beekeeperstudio.io/) | Optional database management tool |
 
----
 
-<br>
+<br><br>
 
 ## 🗄️ Database Setup
 
