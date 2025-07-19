@@ -1,87 +1,103 @@
-## Tutorial
+## 🎥 Tutorial
+
 <a href="https://www.youtube.com/watch?v=DHnbft1AxIw">
   <img src="https://img.youtube.com/vi/DHnbft1AxIw/maxresdefault.jpg" alt="Watch the tutorial" width="600"/>
 </a>
 
-## Database Setup
-For our current database, we have adopted [PostgreSQL](https://www.postgresql.org/) with [MikroORM](https://mikro-orm.io/). We migrated to PostgreSQL due to its advanced transaction handling, JSONB support, and strong consistency guarantees - making it ideal for scalable, high-performance applications.
+---
 
+## 🗄️ Database Setup
+
+We have adopted [PostgreSQL](https://www.postgresql.org/) with [MikroORM](https://mikro-orm.io/) due to its advanced transaction handling, JSONB support, and strong consistency guarantees—making it ideal for scalable, high-performance applications.
+
+### ✅ Steps to Set Up PostgreSQL
+
+1. **Download PostgreSQL**  
+   [Install it here](https://www.postgresql.org/download/). We recommend allowing the installer to include **pgAdmin** (it should by default).
+
+2. **Set the Password**  
+   During installation, set the password for the `postgres` user to `dev12345` — this matches the default in our `.env` file. If you choose a different password, be sure to update `.env`.
+
+3. **Create the Database**  
+   Open **pgAdmin**, expand **Servers**, and create a new database called `bym`.
+
+---
 <br>
 
-1. To begin, download and install PostgreSQL from their [downloads page](https://www.postgresql.org/download/). We would highly recommend to allow the installer to also automatically download and install pgAdmin - it should do this by default.
+## ⚡ Redis Setup
 
-2. During installation, you will be prompted to create a password for your postgres user, we would recommend setting this to `dev12345`, since this is the hardcoded default in our local `.env` file. If you wish to use a different password for local development, you will need to update the `.env` to reflect this.
+We use **Redis** to store user tokens, providing fast and efficient in-memory read/writes.
 
-3. Open pgAdmin, double-click on the 'Servers' dropdown, and create a database called `bym`
+### ✅ Steps to Set Up Redis (Windows)
 
-<br>
+- [Download Redis for Windows](https://github.com/redis-windows/redis-windows/releases)  
+  > Choose the `cygwin.zip` version (not the service).
 
-## Redis Setup
-We are using Redis on our server to store user tokens, for efficient read/writes.
+- Extract the ZIP to a folder (e.g., Desktop).
 
-- To begin, download [redis-windows](https://github.com/redis-windows/redis-windows/releases), and select the `cygwin.zip` one (not the service)
-
-- Once downloaded, extract the contents to a folder of your choice, preferably your Desktop.
-
-- Open the folder and double-click (run) the `redis-server.exe` file. This will run the Redis service in the background.
+- Run `redis-server.exe` to launch Redis.
 
 <img src="https://github.com/user-attachments/assets/5c27941f-dcc6-4935-9342-4a3ffe51072c" alt="Redis" width="600"/>
 
+---
+
 <br>
 
-## Server Setup
-We are running a [Node.js](https://nodejs.org/en) web server with [Koa](https://koajs.com/) using [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
+## 🌐 Server Setup
 
-1. Open a terminal inside the server directory: <code>cd server</code>
+Our backend is a [Node.js](https://nodejs.org/en) web server using [Koa](https://koajs.com/) with [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
 
-<br />
+### ✅ Getting Started
 
-2. Install the required Node dependencies: <code>npm i</code>
+1. Open your terminal and navigate to the server directory:
 
-<br />
+   ```bash
+   cd server
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Initialize the database tables:
+   ```bash
+   npm run db:init
+   ```
+4. Compile and run the server:
+   ```bash
+   npm run db:init
+   ```
+> If successful, the admin dashboard will be available at http://localhost:3001/
 
-3. Next, run the following commands within your `./server` directory of the project:
+> Configuration can be modified via the `.env` file.
 
-```bash
-npm run db:init
+---
+
+<br>
+
+## 🛠️ DBMS Setup (Optional)
+
+For managing your database, we recommend using Beekeeper Studio.
+
+## ✅ Connect to PostgreSQL
+
+1. Open Beekeeper → **New Connection** → Select **PostgreSQL**
+2. Use the following details:
+
+```yaml
+Connection Type:      PostgreSQL
+Connection Mode:      Host & Port
+Host:                 localhost
+Port:                 5432
+User:                 postgres
+Password:             dev12345 (or your custom one)
+Default Database:     bym
 ```
-This will create all the associated database tables
 
-4. Compile and run the application: <code>npm run serve</code>
+3. Give it a name and connect.
 
-<br />
+## Once Connected
 
-If everything runs fine (without error), you can open the admin dashboard at http://localhost:3001
-
-The default configuration will work fine but should you wish to modify it, the environment variables are located in the `.env` file.
-
-<br />
-
-## DBMS Setup
-1. Download a SQL editor and database management tool of your preference, we like to use [Beekeeper Studio](https://www.beekeeperstudio.io/).
-
-    - New Connection > Select a connection type > PostgreSQL
-
-    - Input the following credentials:<br>
-
-      `Connection Type:` PostreSQL
-
-      `Connection Mode:` Host & Port
-
-      `Host:` localhost
-
-      `Port:` 5432
-
-      `User:` postgres
-
-      `Password:` dev12345 (or if you set it to something else)
-
-      `Default Database:` bym
-
-    - You can provide a 'Connection Name' and you should now be able to connect successfully.
-
-    - Once connected, you should see the tables on the left-hand side. Right click on a table > View Data. If you have not run the game yet at this point, it should have no data.
-
-    - Finally, start the server, run the game and once loaded, refresh the database to see populated data within the tables, example:
-
-![image](https://github.com/user-attachments/assets/d2d2e00b-3b19-479a-8453-50e36b05781f)
+- Your tables will appear on the left panel.
+- Right-click a table → **View Data**.
+- If you haven't run the game yet, tables will be empty.
+- After starting the server and running the game, refresh to view populated data.
