@@ -4,7 +4,7 @@
   <img src="https://img.youtube.com/vi/DHnbft1AxIw/maxresdefault.jpg" alt="Watch the tutorial" width="600"/>
 </a>
 
-<br>
+<br><br>
 
 ## 🔧 Prerequisites
 
