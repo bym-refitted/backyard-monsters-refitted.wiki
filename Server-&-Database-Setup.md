@@ -80,7 +80,7 @@ Our backend is a [Node.js](https://nodejs.org/en) web server using [Koa](https:/
    ```
 4. Compile and run the server:
    ```bash
-   npm run db:init
+   npm run server
    ```
 > If successful, the admin dashboard will be available at http://localhost:3001/
 
