@@ -1,4 +1,4 @@
-## Invasion Event Phases
+## ⏳ Invasion Event Phases
 
 | Value | Meaning / Phase       | Client Behavior                              |
 |-------|-----------------------|----------------------------------------------|
