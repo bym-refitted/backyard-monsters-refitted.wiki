@@ -1,5 +1,6 @@
 # ⚙️ Development Settings  
 This configuration file contains **flags** that improve the development process by allowing developers to enable or disable features within the client.  
+
 The game settings file is located at:  
 ```ts
 ./server/src/config/DevSettings.ts
