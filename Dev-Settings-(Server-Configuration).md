@@ -1,5 +1,5 @@
 # ⚙️ Development Settings  
-This configuration file contains **flags** that improve the development process by allowing developers to enable or disable features within the client.  
+This configuration file contains **flags** that improve the development process by allowing developers to enable or disable features server-wide.  
 
 The game settings file is located at:  
 ```ts
