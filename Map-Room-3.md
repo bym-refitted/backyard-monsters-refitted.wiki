@@ -140,3 +140,54 @@ This special tile set is used in specific zones like the "Inferno" area.
 - **Border/Inferno tiles** share the same final range: `99 ≤ h < 100`.
 
 ---
+
+<br>
+
+# MapRoom3 Cell Properties
+
+MapRoom3 uses a compact data format where cell information is sent from the server and parsed by the client. The client uses bit fields to efficiently store and retrieve cell data.
+
+### Tribe Outpost Cell Example
+
+```typescript
+{
+  uid: 0,                              // No user owns this
+  b: EnumYardType.WILD_MONSTER,        // Cell type
+  bid: 1234,                           // Base ID
+  n: "Kozu",                           // Tribe name
+  tid: 0,                              // Tribe index (0 = Kozu)
+  x: 14,                               // Map X coordinate
+  y: 14,                               // Map Y coordinate
+  l: 5,                                // Base level
+  dm: 0,                               // No damage
+  rel: EnumBaseRelationship.ENEMY,     // Enemy relationship
+  d: 0,                                // Not destroyed
+}
+```
+
+### Player Base Cell Example
+
+```typescript
+{
+  uid: 12345,                          // User ID
+  b: EnumYardType.MAIN_YARD,           // Main base
+  bid: 67890,                          // Base ID
+  n: "PlayerName",                     // Player name
+  fbid: "",                            // Facebook ID
+  pic_square: "https://...",           // Profile picture URL
+  aid: 999,                            // Alliance ID
+  tid: 0,                              // No tribe
+  x: 250,                              // Map X coordinate
+  y: 250,                              // Map Y coordinate
+  l: 8,                                // Level
+  pl: 150,                             // Player level
+  r: 15,                               // Attack range
+  dm: 25,                              // Damaged
+  rel: EnumBaseRelationship.SELF,      // Allied player
+  lo: 0,                               // Visible
+  fr: 1,                               // Is a Facebook friend
+  p: 0,                                // No protection
+  d: 0,                                // Not destroyed
+  t: 0                                 // No truce
+}
+```
