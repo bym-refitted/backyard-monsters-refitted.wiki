@@ -21,8 +21,11 @@ An alternative option which is far superior for debugging and contributions to t
 
 **Warning:** The major drawback about using VSCode to compile the client is, that the recompilation of a decompiled source from JPEXS is not stable, as the tool has it's own library for how to recompile and interpret AS3. Therefore as a result, issues which are not present in JPEXS, may be present when compiling and playing the game via VSCode.
 
+1. Install Java ([JDK 11](https://www.oracle.com/europe/java/technologies/javase/jdk11-archive-downloads.html) or higher) and set the `PATH` in your Environment Variables to point to the `/bin` directory of your Java installation.
 
-1. Download this pre-configured [Apache Flex SDK](https://drive.usercontent.google.com/uc?id=1Xz2zaWIZBwpE6ttHqtoKKGTD3_koLAzY&authuser=2&export=download).
+<br>
+
+2. Download this pre-configured [Apache Flex SDK](https://drive.usercontent.google.com/uc?id=1Xz2zaWIZBwpE6ttHqtoKKGTD3_koLAzY&authuser=2&export=download).
 
 <br>
 
