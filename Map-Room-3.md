@@ -155,7 +155,6 @@ MapRoom3 uses a compact data format where cell information is sent from the serv
   b: EnumYardType.WILD_MONSTER,        // Cell type
   bid: 1234,                           // Base ID
   n: "Kozu",                           // Tribe name
-  tid: 0,                              // Tribe index (0 = Kozu)
   x: 14,                               // Map X coordinate
   y: 14,                               // Map Y coordinate
   l: 5,                                // Base level
