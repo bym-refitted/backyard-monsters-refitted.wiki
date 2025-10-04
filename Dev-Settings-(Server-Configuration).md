@@ -24,7 +24,8 @@ The game settings file is located at:
 | `logMissingAssets`     | Boolean | `false` | Logs all missing assets and their paths to the server console. |
 | `unlockAllEventRewards`| Boolean | `false` | Grants all unlockable event rewards (set before record creation). |
 | `skipDescent`          | Boolean | `false` | Enables/disables the Inferno descent sequence. |
-| `startEventNowOverride` | Number   |  `0` | Override epoch timestamp for event start dates. If set, the event begins immediately from this timestamp. Default: `0` (no override). |
+| `wmi1StartNowOverride` | Number   |  `0` | Override epoch timestamp for WMI1 event start dates. If set, the event begins immediately from this timestamp. Default: `0` (no override). |
+| `wmi2StartNowOverride` | Number   |  `0` | Override epoch timestamp for WMI2 event start dates. If set, the event begins immediately from this timestamp. Default: `0` (no override). |
 | `skipTutorial`         | Boolean | `false` | Enables/disables the tutorial phase. |
 | `allowedMessageType`   | Object  | `{ message: true }`| Defines which message types are allowed from the client. |
 
@@ -42,7 +43,8 @@ infernoSandbox: false,
 logMissingAssets: false,
 unlockAllEventRewards: true,
 skipDescent: false,
-startEventNowOverride: 1756039033,
+wmi1StartNowOverride: 1756039033,
+wmi2StartNowOverride: 0,
 skipTutorial: false,
 allowedMessageType: {
   message: true,
