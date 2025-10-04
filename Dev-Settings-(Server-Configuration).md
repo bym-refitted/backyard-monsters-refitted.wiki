@@ -1,4 +1,4 @@
-# ⚙️ Development Settings  
+# Development Settings  
 This configuration file contains **flags** that improve the development process by allowing developers to enable or disable features server-wide.  
 
 The game settings file is located at:  
@@ -6,11 +6,11 @@ The game settings file is located at:
 ./server/src/config/DevSettings.ts
 ```
 
-⚠️ **Note:** For some flags (such as loading dev bases or rewards), you will need to wipe your database.  
+> **Note:** For some flags (such as loading dev bases or rewards), you will need to wipe your database.  
 
 ---
 
-## 🔑 Available Flags  
+## Available Flags  
 
 | Flag                  | Type    | Default | Description |
 |------------------------|---------|---------|-------------|
@@ -31,7 +31,7 @@ The game settings file is located at:
 
 ---
 
-## 📄 Example Config  
+## Example Config  
 
 ```js
 maproom: true,
