@@ -60,6 +60,8 @@ Each map cell contains the following data fields:
 
 Outlines the altitude (`min_alt` to `max_alt`) ranges in which each tile image appears in the **MapRoom3** world. Tiles are grouped by theme, and ranges are inclusive of `min_alt` and exclusive of `max_alt`.
 
+Cells with altitude >= 51 are BLOCKED - they cannot have bases placed on them such as strongholds, resource outposts, etc. Therefore, to visually place bases on top of clover tiles, we can set their altitude to `50` 
+
 ---
 
 ### 🌿 Clover Tiles
