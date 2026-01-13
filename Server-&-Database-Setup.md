@@ -16,7 +16,7 @@ Before proceeding with the setup, please ensure the following tools are installe
 | **PostgreSQL** | [postgresql.org/download](https://www.postgresql.org/download/) | Database server |
 | **pgAdmin** | Usually bundled with PostgreSQL | Optional but recommended database management tool |
 | **Redis** | [redis-windows releases](https://github.com/redis-windows/redis-windows/releases) | Choose the `cygwin.zip` version (not the service) |
-| **Node.js** | [nodejs.org](https://nodejs.org/en) | LTS version recommended |
+| **Bun** | [bun.com](https://bun.com/docs/installation) | Latest version recommended |
 | **Beekeeper Studio** | [beekeeperstudio.io](https://www.beekeeperstudio.io/) | Optional database management tool |
 
 
@@ -61,7 +61,7 @@ We use **Redis** to store user tokens, providing fast and efficient in-memory re
 
 ## 🌐 Server Setup
 
-Our backend is a [Node.js](https://nodejs.org/en) web server using [Koa](https://koajs.com/) with [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
+Our backend is a web server built with [Bun](https://bun.com/) and [Koa](https://koajs.com/) written in [TypeScript](https://www.youtube.com/watch?v=zQnBQ4tB3ZA).
 
 ### ✅ Getting Started
 
@@ -72,15 +72,15 @@ Our backend is a [Node.js](https://nodejs.org/en) web server using [Koa](https:/
    ```
 2. Install dependencies:
    ```bash
-   npm install
+   bun install
    ```
 3. Initialize the database tables:
    ```bash
-   npm run db:init
+   bun run db:init
    ```
 4. Compile and run the server:
    ```bash
-   npm run serve
+   bun run serve
    ```
 > If successful, the admin dashboard will be available at http://localhost:3001/
 
