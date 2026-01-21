@@ -86,7 +86,7 @@ ncpElligible
 <br>
 
 ## Profiling SWF with Adobe Scout CC
-We use Adobe Scout CC for profiling the client application to determine performance bottleneck and better understand the client logic overhead.
+We use Adobe Scout CC for profiling the client application to determine performance bottlenecks and better understand the client logic overhead.
 
 1. Download [Adobe Scout CC](https://drive.google.com/file/d/1QpqmltFgLV5H23-sYGCtVhg9EQu71i66/view?usp=sharing) from our Google Drive.
 
