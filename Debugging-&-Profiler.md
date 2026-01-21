@@ -84,6 +84,9 @@ fullscreen
 ncpElligible
 ```
 <br>
+<br>
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/b80c1e65-e031-4727-9b21-3800e35762df" />
 
 ## Profiling SWF with Adobe Scout CC
 We use Adobe Scout CC for profiling the client application to determine performance bottlenecks and better understand the client logic overhead.
