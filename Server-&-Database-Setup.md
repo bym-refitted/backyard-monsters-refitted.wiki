@@ -5,7 +5,7 @@ Before proceeding with the setup, please ensure the following tools are installe
 | Tool | Download Link | Notes |
 |------|---------------|-------|
 | **Git** | [git-scm.com/downloads](https://git-scm.com/downloads) | Required for cloning the repository and version control |
-| **PostgreSQL** | [postgresql.org/download](https://www.postgresql.org/download/) | Database server |
+| **PostgreSQL 16** | [postgresql.org/download](https://www.postgresql.org/download/) | Database server |
 | **pgAdmin** | Usually bundled with PostgreSQL | Optional but recommended database management tool |
 | **Redis** | [redis-windows releases](https://github.com/redis-windows/redis-windows/releases) | Choose the `cygwin.zip` version (not the service) |
 | **Bun** | [bun.com](https://bun.com/docs/installation) | Latest version recommended |
