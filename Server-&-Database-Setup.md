@@ -76,11 +76,11 @@ Our backend is a web server built with [Bun](https://bun.com/) and [Koa](https:/
    ```
 3. Initialize the database tables:
    ```bash
-   bun run db:init
+   bun db:init
    ```
 4. Compile and run the server:
    ```bash
-   bun run serve
+   bun dev
    ```
 > If successful, the admin dashboard will be available at http://localhost:3001/
 
