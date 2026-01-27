@@ -14,7 +14,7 @@ We have carefully selected a modern tech stack that best fits our development ne
 
 | Technology | Version | Purpose |
 |------------|---------|---------|
-| **Node.js** | v22.14.0 | Runtime environment |
+| **Bun** | v1.3.6 | Runtime environment |
 | **TypeScript** | Latest | Type-safe JavaScript development |
 | **KoaJS** | Latest | Web application framework |
 | **Redis** | Latest | In-memory data structure store |
@@ -24,7 +24,7 @@ We have carefully selected a modern tech stack that best fits our development ne
 
 | Technology | Purpose |
 |------------|---------|
-| **PostgreSQL** | Primary database system |
+| **PostgreSQL 16** | Primary database system |
 | **MikroORM** | Object-relational mapping |
 
 ### Client Development
