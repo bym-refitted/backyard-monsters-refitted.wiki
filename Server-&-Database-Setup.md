@@ -1,11 +1,3 @@
-## 🎥 Tutorial
-
-<a href="https://www.youtube.com/watch?v=DHnbft1AxIw">
-  <img src="https://img.youtube.com/vi/DHnbft1AxIw/maxresdefault.jpg" alt="Watch the tutorial" width="600"/>
-</a>
-
-<br><br>
-
 ## 🔧 Prerequisites
 
 Before proceeding with the setup, please ensure the following tools are installed:
