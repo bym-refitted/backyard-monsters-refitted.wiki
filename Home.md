@@ -17,14 +17,14 @@ We have carefully selected a modern tech stack that best fits our development ne
 | **Bun** | v1.3.6 | Runtime environment |
 | **TypeScript** | Latest | Type-safe JavaScript development |
 | **KoaJS** | Latest | Web application framework |
-| **Redis** | Latest | In-memory data structure store |
+| **Redis** | v8.4.0 | In-memory data structure store |
 | **Docker** | Latest | Containerization platform |
 
 ### Database Layer
 
 | Technology | Purpose |
 |------------|---------|
-| **PostgreSQL 16** | Primary database system |
+| **PostgreSQL 18** | Primary database system |
 | **MikroORM** | Object-relational mapping |
 
 ### Client Development
