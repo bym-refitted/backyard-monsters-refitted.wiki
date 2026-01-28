@@ -24,7 +24,7 @@ We have carefully selected a modern tech stack that best fits our development ne
 
 | Technology | Purpose |
 |------------|---------|
-| **PostgreSQL 18** | Primary database system |
+| **PostgreSQL 18.1** | Primary database system |
 | **MikroORM** | Object-relational mapping |
 
 ### Client Development
