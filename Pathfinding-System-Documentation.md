@@ -13,7 +13,7 @@ This document explains how the pathfinding system works in the original game at 
 
 <br>
 
-## 📊 The `_costs` Grid
+# 📊 The `_costs` Grid
 
 ### Grid Initialization
 
@@ -91,7 +91,7 @@ The grid resets when `ResetCosts()` is called during:
 
 <br>
 
-## 🔄 Coordinate Conversion
+# 🔄 Coordinate Conversion
 
 ### Coordinate Systems
 
@@ -121,7 +121,7 @@ Grid_Y = floor((Cartesian_Y / 10) + (grid_height / 2))
 
 <br>
 
-## 📋 Pathfinding Tasks
+# 📋 Pathfinding Tasks
 
 ### Task Types
 
@@ -173,7 +173,7 @@ Monsters use `findTarget()` to choose initial targets:
 
 <br>
 
-## 🔍 Finding the Path
+# 🔍 Finding the Path
 
 ### Flood Task Initialization
 
@@ -285,7 +285,7 @@ This causes monsters to spread across their target area.
 
 <br>
 
-## 👁️ Line of Sight Checks
+# 👁️ Line of Sight Checks
 
 PATHING includes a Line of Sight function (used outside pathfinding):
 
@@ -314,7 +314,7 @@ Two monsters making Line of Sight checks to a sniper tower:
 
 <br>
 
-## 🚩 Summary of Known or Flagged Issues
+# 🚩 Summary of Known or Flagged Issues
 
 | Issue | Impact |
 |-------|--------|
