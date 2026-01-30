@@ -40,6 +40,8 @@ Despite the function name `RegisterBuilding` implying it's used for many kinds o
 
 **Resetting the Grid.** Each game tick, PATHING checks whether the grid's "cost" values need to be reset. This is true whenever the `ResetCosts` function is called. `ResetCosts` is called whenever loading a base, when a wild monster attack begins, and *whenever a building is destroyed during an attack*.
 
+<br>
+
 ## Converting Building Coordinates to Grid Coordinates
 PATHING has functions to convert coordinates between their isometric, Cartesian, and `_costs` grid values.
 - `FromISO` and `ToISO` convert isometric coordinates to Cartesian coordinates and vice versa.
@@ -54,6 +56,8 @@ To convert from Cartesian coordinates to the Grid's coordinate system:
 > **Notable flaw:**
 > Building locations are placed in increments of 5 in the game. But, whether you place a building at Cartesian coordinates (x125, y85), or at (x120, y80)... the building will still be placed on the same `_costs` grid space because the coordinates are divided by 10 then turned into an integer.
 > In other words, the pathfinding grid's resolution is *coarser* than it is for building placement.
+
+<br>
 
 ## Pathfinding Tasks
 **Task Types.** PATHING contains all of its current "Pathfinding Tasks" in its `_floods` object. There are two kinds of tasks, which I will call a *Flood Task* and a *Path Task*.
@@ -79,6 +83,8 @@ If the callback function is called due to the `_costs` grid being reset, the mon
 > When adding a monster's callback function to a *Path Task*, the code **does not check for duplicates**.
 
 **Choosing a Target.** Attacking monsters choose their initial target via their `findTarget` function. Monsters typically find the two closest buildings to target (closest literally on the screen, nothing pathfinding related is used to determine what's closest). The only exception is monsters that prefer targeting other monsters, which simply just move straight to their target monster.
+
+<br>
 
 ## Finding the Path
 **Completing a Flood Task.** When a *Flood Task* is initialized, it takes every grid space the target area encompasses and adds it all to a "fill" array and an "edge" array.
@@ -158,6 +164,8 @@ In the end, the final path appears as follows:
 **If a Monster Ignores Walls,** then any grid space containing a wall is treated as having a grid cost of "20" during the "flood fill" algorithm step. *Flood Tasks* that ignore walls are separated from the ones that don't ignore walls, even if the target locations are the same.
 
 **Random Movement.** When a monster is very close to its target, it has a 60% for it to move to a random grid space within 3 spaces, as long as that random grid space does not have a higher depth. This makes it so monsters spread out across their target if they can.
+
+<br>
 
 ## Line of Sight Checks
 While PATHING does not do any Line of Sight checks in its Pathfinding algorithm, it does contain the function for doing such checks. In order to check if a monster has a Line of Sight to their target: it first finds the direction towards the target, then starts advancing towards the target in a straight line starting from the monster's position. The space is checked for a wall each time it advances. If it sees a wall, then the check naturally fails.
