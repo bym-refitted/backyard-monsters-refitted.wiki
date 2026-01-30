@@ -37,6 +37,8 @@ Buildings contribute costs to grid cells through their `_gridCost` arrays, which
 - **Outer region:** Lower cost (typically 10)
 - **Inner region:** Higher cost (typically 200)
 
+> _It is worth noting that while most buildings do have an "inner" and "outer" region, buildings can have any number of defined regions_
+
 This encourages monsters to path around buildings rather than through them.
 
 **Important:** Costs are **additive**, not overwritten. Overlapping regions accumulate their costs.
