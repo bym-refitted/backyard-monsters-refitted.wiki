@@ -1,5 +1,7 @@
 This document explains how the pathfinding system works in the original game at a technical level, based on decompiled code.
+
 ---
+
 ## Table of Contents
 1. [The Costs Grid](#-the-_costs-grid)
 2. [Coordinate Conversion](#-coordinate-conversion)
