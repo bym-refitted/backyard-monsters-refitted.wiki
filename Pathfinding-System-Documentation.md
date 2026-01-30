@@ -1,5 +1,3 @@
-# Pathfinding System Documentation
-
 This document explains how the pathfinding system works in the original game at a technical level, based on decompiled code.
 
 ---
