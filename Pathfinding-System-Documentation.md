@@ -1,14 +1,12 @@
 This document explains how the pathfinding system works in the original game at a technical level, based on decompiled code.
 
 ---
-
 ## Table of Contents
-
-1. [The Costs Grid](#the-_costs-grid)
-2. [Coordinate Conversion](#coordinate-conversion)
-3. [Pathfinding Tasks](#pathfinding-tasks)
-4. [Finding the Path](#finding-the-path)
-5. [Line of Sight Checks](#line-of-sight-checks)
+1. [The Costs Grid](#-the-_costs-grid)
+2. [Coordinate Conversion](#-coordinate-conversion)
+3. [Pathfinding Tasks](#-pathfinding-tasks)
+4. [Finding the Path](#-finding-the-path)
+5. [Line of Sight Checks](#-line-of-sight-checks)
 
 
 <br>
