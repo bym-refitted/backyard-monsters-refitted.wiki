@@ -8,6 +8,7 @@ This document explains how the pathfinding system works in the original game at 
 3. [Pathfinding Tasks](#-pathfinding-tasks)
 4. [Finding the Path](#-finding-the-path)
 5. [Line of Sight Checks](#%EF%B8%8F-line-of-sight-checks)
+6. [Summary of Known or Flagged Issues](#-summary-of-known-or-flagged-issues)
 
 
 <br>
