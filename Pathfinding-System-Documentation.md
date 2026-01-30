@@ -311,7 +311,9 @@ Two monsters making Line of Sight checks to a sniper tower:
 
 ---
 
-## Summary of Known Issues
+<br>
+
+## 🚩 Summary of Known or Flagged Issues
 
 | Issue | Impact |
 |-------|--------|
@@ -321,6 +323,3 @@ Two monsters making Line of Sight checks to a sniper tower:
 | Diagonal cost priority | Suboptimal paths with inflated costs |
 | Out-of-bounds nudging into walls | Monsters target edge walls unnecessarily |
 
----
-
-*Documentation based on decompiled code analysis*
