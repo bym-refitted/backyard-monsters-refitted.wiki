@@ -275,7 +275,7 @@ Once the algorithm reaches a starting point:
 
 ### Random Movement
 
-Monsters within 3 cells of target have **60% chance** to:
+When a monster is on a cell with a depth of 20 or less they have a **60% chance** to:
 - Move to random cell within 3-cell radius
 - Only if random cell depth ≤ current depth
 
