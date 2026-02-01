@@ -1,5 +1,3 @@
-# Client Recompilation Guide
-
 ### Setup Instructions
 
 1. **Install Java**
