@@ -63,7 +63,7 @@ Our backend is a web server built with [Bun](https://bun.com/) and [Koa](https:/
     git clone https://github.com/bym-refitted/backyard-monsters-refitted.git
     ```
 
-2. Open your terminal and navigate to the server directory:
+2. Navigate to the server directory within the project:
 
    ```bash
    cd server
