@@ -76,7 +76,7 @@ Our backend is a web server built with [Bun](https://bun.com/) and [Koa](https:/
    ```bash
    bun db:init
    ```
-5 . Compile and run the server:
+5. Compile and run the server:
    ```bash
    bun dev
    ```
