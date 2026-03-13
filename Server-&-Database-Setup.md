@@ -57,20 +57,26 @@ Our backend is a web server built with [Bun](https://bun.com/) and [Koa](https:/
 
 ### ✅ Getting Started
 
-1. Open your terminal and navigate to the server directory:
+1. Clone the project:
+
+    ```bash
+    git clone https://github.com/bym-refitted/backyard-monsters-refitted.git
+    ```
+
+2. Open your terminal and navigate to the server directory:
 
    ```bash
    cd server
    ```
-2. Install dependencies:
+3. Install dependencies:
    ```bash
    bun install
    ```
-3. Initialize the database tables:
+4. Initialize the database tables:
    ```bash
    bun db:init
    ```
-4. Compile and run the server:
+5 . Compile and run the server:
    ```bash
    bun dev
    ```
