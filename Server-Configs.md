@@ -3,7 +3,7 @@ This configuration file contains **flags** that improve the development process 
 
 The game settings file is located at:  
 ```ts
-./server/src/config/DevSettings.ts
+./server/src/config/GameConfig.ts
 ```
 
 > **Note:** For some flags (such as loading dev bases or rewards), you will need to wipe your database.  
