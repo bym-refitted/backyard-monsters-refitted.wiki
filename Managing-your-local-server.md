@@ -9,7 +9,7 @@ cd server
 ⚡ To keep your local server up-to-date and in-sync with the main GitHub repository, run the following command:
 
 ```bash
-git stash && git pull && bun install
+git stash -u && git pull && bun install
 ```
 
 This will:
