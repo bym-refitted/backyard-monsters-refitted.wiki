@@ -1,6 +1,6 @@
 # Updating Local Server from Main GitHub Repository
 
-⚡ To keep your local server up-to-date and in-sync with the main GitHub repository, run the following command from the root of the project:
+⚡ To update your local server and keep it in-sync with the main GitHub repository, run the following command from the root of the project:
 
 ```bash
 cd server; git stash -u; git pull; bun install; bun dev;
