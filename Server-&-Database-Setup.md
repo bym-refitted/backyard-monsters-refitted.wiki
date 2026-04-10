@@ -8,7 +8,7 @@ Before proceeding with the setup, please ensure the following tools are installe
 | **PostgreSQL 18** | [postgresql.org/download](https://www.postgresql.org/download/) | Database server |
 | **pgAdmin** | Usually bundled with PostgreSQL | Optional but recommended database management tool |
 | **Redis** | [redis-windows releases](https://github.com/redis-windows/redis-windows/releases) | Choose the `cygwin.zip` version (not the service) |
-| **Bun** | [bun.com](https://bun.com/docs/installation) | Latest version recommended |
+| **Bun** | [bun.com](https://bun.com/docs/installation) | => 1.3.12 |
 | **Beekeeper Studio** | [beekeeperstudio.io](https://www.beekeeperstudio.io/) | Optional database management tool |
 
 
