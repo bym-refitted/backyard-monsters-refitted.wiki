@@ -64,8 +64,3 @@ docker compose up
 ```
 
 > ⚠️ **`down -v` deletes all stored data.** Only use this if you want a completely fresh start.
-
-
-### ❌ Docker won't start *(Windows)*
-
-Enable virtualization in your BIOS and ensure **Windows Subsystem for Linux** and **Virtual Machine Platform** are enabled in Windows Features.
