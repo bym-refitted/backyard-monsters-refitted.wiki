@@ -1,3 +1,13 @@
+## 🎬 Tutorial
+We recommend to follow the Docker tutorial for quick and easy setup, however, if you don't want to use Docker, you can follow the instructions below this section.
+
+<a href="https://www.youtube.com/watch?v=rbmBZWl-FsY">
+  <img src="https://img.youtube.com/vi/rbmBZWl-FsY/hqdefault.jpg" style="width: 100%; max-width: 500px;">
+</a>
+
+<br>
+<br>
+
 ## 🔧 Prerequisites
 
 Before proceeding with the setup, please ensure the following tools are installed:
