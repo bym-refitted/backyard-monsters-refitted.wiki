@@ -1,9 +1,20 @@
-## 🎬 Tutorial
+## 🎬 Tutorials
 We recommend to follow the Docker tutorial for quick and easy setup, however, if you don't want to use Docker, you can follow the instructions below this section.
 
-<a href="https://www.youtube.com/watch?v=d7obn2h3GTI">
-  <img src="https://img.youtube.com/vi/d7obn2h3GTI/hqdefault.jpg" style="width: 100%; max-width: 500px;">
-</a>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=d7obn2h3GTI">
+        <img src="https://img.youtube.com/vi/d7obn2h3GTI/hqdefault.jpg" width="400">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=50BNBfGmEdI">
+        <img src="https://img.youtube.com/vi/50BNBfGmEdI/hqdefault.jpg" width="400">
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br>
 <br>
