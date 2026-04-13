@@ -1,5 +1,5 @@
 ## 🎬 Tutorials
-We recommend to follow the Docker tutorial for quick and easy setup, however, if you don't want to use Docker, you can follow the instructions below this section.
+We recommend to follow the Docker setup tutorial for quick and easy maintenance, both videos walkthrough how to set up Docker and how to manage it. If you prefer to skip Docker altogether, follow the written guide below, for manual setup of each service.
 
 <table>
   <tr>
