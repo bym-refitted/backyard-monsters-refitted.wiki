@@ -14,7 +14,7 @@ LOGGER.Log("err", "We ran into an issue here");
 <br>
 
 ## Client console
-In `GameConfig.ts` we can enabled `debugMode` - this flag enables a debug developer console on the client which can be enabled by pressing the `>` (not the arrow keys) key on the keyboard, or in other cases the tilde key. This gives us direct access to `print()` statements on the client. An example:
+In `GameConfig.ts` we can enable `debugMode` - this flag enables a debug developer console on the client which can be enabled by pressing the `>` key (not the arrow keys) or tilde key on the keyboard, or in other cases the tilde key. This gives us direct access to `print()` statements on the client. An example:
 
 ```js
 print("This is a print statement in BASE.as");
