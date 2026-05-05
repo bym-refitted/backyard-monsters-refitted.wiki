@@ -32,7 +32,7 @@ docker --version
 From the `server/` directory:
 
 ```bash
-docker compose up
+docker compose up --build
 ```
 
 On first run, Docker will build the image and initialize the database automatically. Subsequent runs will start instantly.
