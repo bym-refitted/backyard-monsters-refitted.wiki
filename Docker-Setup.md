@@ -1,8 +1,14 @@
 ## 🎬 Tutorial
 
-<a href="https://www.youtube.com/watch?v=rbmBZWl-FsY">
-  <img src="https://img.youtube.com/vi/rbmBZWl-FsY/hqdefault.jpg" style="width: 100%; max-width: 500px;">
-</a>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.youtube.com/watch?v=d7obn2h3GTI">
+        <img src="https://img.youtube.com/vi/d7obn2h3GTI/hqdefault.jpg" width="400">
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br>
 <br>
