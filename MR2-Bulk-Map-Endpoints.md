@@ -1,5 +1,3 @@
-# MR2 Bulk Map Endpoints
-
 Two read-only endpoints that return an entire Map Room 2 world in a single request, replacing the 6,400 `getarea` calls currently needed to see one.
 
 They exist because `getarea` mixes four kinds of data with wildly different lifetimes — deterministic terrain, slow-changing occupancy, per-tick resources, and per-viewer state. Because the per-viewer fields are in there, **no `getarea` response can ever be shared between two callers**, which is why it can never be cached. These endpoints emit only the first two kinds, so one computation serves every consumer.
