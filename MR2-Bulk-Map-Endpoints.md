@@ -1,3 +1,8 @@
+> **Access is granted consumer by consumer.** There is no self-service signup and no shared
+> public key. If you are building something that needs these endpoints, ask for a key in the
+> BYM Refitted Discord and one will be issued under your project's name. Keys are tied to a
+> project, not to a player account, and can be revoked individually.
+
 Two read-only endpoints that return an entire Map Room 2 world in a single request, replacing the 6,400 `getarea` calls currently needed to see one.
 
 They exist because `getarea` mixes four kinds of data with wildly different lifetimes — deterministic terrain, slow-changing occupancy, per-tick resources, and per-viewer state. Because the per-viewer fields are in there, **no `getarea` response can ever be shared between two callers**, which is why it can never be cached. These endpoints emit only the first two kinds, so one computation serves every consumer.
@@ -19,6 +24,7 @@ Live resources and monsters are deliberately **not** included — see [What is n
 - [Data you can derive without calling us](#data-you-can-derive-without-calling-us)
 - [What is not included](#what-is-not-included)
 - [Before and after](#before-and-after)
+- [Issuing keys (server operators)](#issuing-keys-server-operators)
 
 ---
 
@@ -26,15 +32,35 @@ Live resources and monsters are deliberately **not** included — see [What is n
 
 ## Authentication
 
-Both endpoints require a bearer token, the same one `player/getinfo` returns:
+Both endpoints require an API key issued to you specifically, sent in the `X-API-Key` header:
 
 ```
-Authorization: Bearer <token>
+X-API-Key: bymr_<64 hex characters>
 ```
 
-They do **not** require Discord age verification (`verifyAccountStatus`), unlike `getarea`. The responses contain no per-viewer data, so any authenticated account can read them.
+This is **not** the bearer token `player/getinfo` returns. That token has no access here — these routes do not run `verifyUserAuth` at all. A key identifies your project rather than a player, so you do not need a game account to use them, and Discord age verification (`verifyAccountStatus`) does not apply either, because the responses contain no per-viewer data.
 
-Rate limits are **per user**, not per IP, so a proxy serving many players is not penalised for sharing an egress address.
+Only a SHA-256 hash of your key is stored, alongside a short `bymr_xxxxxxxx` prefix used to identify it by sight. Nobody can recover the key after it is issued, us included — if you lose it, ask for a replacement and the old one will be revoked.
+
+### When a key is rejected
+
+A missing, unknown or revoked key gets a plain `401`:
+
+```json
+{ "error": "Missing or invalid API key" }
+```
+
+Note that this is a genuine `401`. Most of this server's endpoints answer errors with HTTP `200` and put the real status in the body, to accommodate the Flash client — the bulk endpoints deliberately do not, so ordinary HTTP clients and proxies behave the way you expect.
+
+### Rate limits
+
+Limits are keyed by **your consumer name**, not by IP. A proxy serving many players is not penalised for sharing an egress address, and conversely two of your own servers draw on the same budget.
+
+Both endpoints allow **10 requests per minute**.
+
+### Revocation
+
+A validated key is cached server-side for up to an hour, so sending it on every request costs nothing. Revocation is not subject to that delay — a revoked key stops working on its very next request.
 
 ---
 
@@ -52,7 +78,7 @@ The complete terrain height map for a world. Deterministic and fixed for the lif
 
 | Header | Description |
 |---|---|
-| `Authorization` | `Bearer <token>` — required |
+| `X-API-Key` | Your issued key — required |
 | `Accept-Encoding` | `br` preferred, then `gzip`, else identity |
 | `If-None-Match` | Send a previously received `ETag` to get a `304` |
 
@@ -89,14 +115,14 @@ value = terrain height     // integer, observed range 34-201
 | `200` | The map |
 | `304` | Your cached copy is current |
 | `400` | `worldid` missing, unknown, or not an MR2 world |
-| `401` | Missing or invalid token |
+| `401` | Missing, unknown or revoked API key |
 | `429` | Rate limited — 10 requests per minute |
 
 ### Example
 
 ```bash
 curl --compressed \
-  -H "Authorization: Bearer $TOKEN" \
+  -H "X-API-Key: $BYMR_API_KEY" \
   "https://server.bymrefitted.com/worldmapv2/terrain?worldid=$WORLD" \
   -o terrain.bin
 ```
@@ -107,7 +133,7 @@ import requests
 r = requests.get(
     f"{BASE}/worldmapv2/terrain",
     params={"worldid": world_id},
-    headers={"Authorization": f"Bearer {token}"},
+    headers={"X-API-Key": api_key},
 )
 heights = r.content                      # bytes, len == 640_000
 height_at = lambda x, y: heights[x * 800 + y]
@@ -291,3 +317,32 @@ avatar URL    :  92 bytes   -> sent once per player, not once per cell
 ```
 
 A full world via `getarea` transfers tens of megabytes. Via the bulk endpoints it is **340 KB once, then 1.37 MB per poll**.
+
+---
+
+<br>
+
+## Issuing keys (server operators)
+
+> This section is for whoever runs the server. Consumers do not need it — ask in the Discord.
+
+Keys live in the `bym.api_consumer` table and are managed by `server/src/scripts/api-consumers.ts`, wired up as three scripts. Run them from `server/`:
+
+| Command | Does |
+|---|---|
+| `bun run consumer:create <name>` | Issues a key for a consumer and prints it **once** |
+| `bun run consumer:list` | Lists every key with its prefix, status and last use |
+| `bun run consumer:revoke <id>` | Revokes a key, by the id shown in `consumer:list` |
+
+`consumer:create` writes the key to stdout and never again — only its SHA-256 hash and a `bymr_xxxxxxxx` prefix are kept. Hand it over through a private channel; if it is lost, issue a new one and revoke the old.
+
+`consumer:revoke` updates the database **and** writes a revoked marker into the Redis cache, which is why revocation takes effect on the consumer's next request instead of whenever their cached entry would have expired. If Redis is unreachable the script says so and exits non-zero: the key is revoked in Postgres but may keep working for up to an hour, so re-run it once Redis is back.
+
+**To rotate a key**, create a second one under the same name, hand it over, and revoke the old one after the consumer has switched. Nothing forbids two active keys sharing a name, which is what makes a zero-downtime handover possible.
+
+A couple of things worth knowing when reading `consumer:list`:
+
+- `last_used_at` is only refreshed on a database lookup, not on a cache hit, so it is accurate to within the one-hour cache TTL. Read it as "used recently", not as a precise timestamp.
+- Only valid keys are ever cached, so someone spraying random keys at the endpoint cannot fill Redis.
+
+Finally, when `ENV=local` the key check is skipped entirely, so the bulk endpoints can be exercised in development without issuing anything.
