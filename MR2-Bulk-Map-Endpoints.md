@@ -1,4 +1,4 @@
-> **Access is granted consumer by consumer.** There is no self-service signup and no shared
+> **Access is granted on a per consumer basis.** There is no self-service signup and no shared
 > public key. If you are building something that needs these endpoints, ask for a key in the
 > BYM Refitted Discord and one will be issued under your project's name. Keys are tied to a
 > project, not to a player account, and can be revoked individually.
