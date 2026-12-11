@@ -14,7 +14,7 @@ We have carefully selected a modern tech stack that best fits our development ne
 
 | Technology | Version | Purpose |
 |------------|---------|---------|
-| **Bun** | v1.3.6 | Runtime environment |
+| **Bun** | Latest  | Runtime environment |
 | **TypeScript** | Latest | Type-safe JavaScript development |
 | **KoaJS** | Latest | Web application framework |
 | **Redis** | v8.4.0 | In-memory data structure store |
